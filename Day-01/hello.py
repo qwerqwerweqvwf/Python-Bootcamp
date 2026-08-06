@@ -1,0 +1,5 @@
+print("=" * 40)
+print("Hello, NVIDIA!")
+print("Name: Ibrahim")
+print("Goal: AI Hardware Engineer")
+print("=" * 40)
